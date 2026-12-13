@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusShield</string>
+    <string name="accessibility_service_description">Detects only when a blocked app opens to keep you focused. Zero screen content or passwords are read. 100% offline privacy.</string>
+</resources>
